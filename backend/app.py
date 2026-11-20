@@ -10,6 +10,8 @@ from datetime import datetime
 import uuid
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # Use absolute paths
 BASE_DIR = Path(__file__).parent.parent.resolve()
 DB_PATH = str(BASE_DIR / 'data' / 'aiboard.db')
